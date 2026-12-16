@@ -21,34 +21,34 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="629" height="319" rx="16" fill="#050706" stroke="#17261D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="319" rx="16" fill="#06090F" stroke="#172230" stroke-width="1"/>
   
-    <rect x="32" y="28" width="12" height="12" rx="3" fill="#22C55E"/>
-    <text x="54" y="39" font-size="14" font-weight="700" fill="#7E9E88">STATS</text>
+    <rect x="32" y="28" width="12" height="12" rx="3" fill="#18A88C"/>
+    <text x="54" y="39" font-size="14" font-weight="700" fill="#8B9BB0">STATS</text>
     <g transform="translate(510,22)">
-    <rect width="92" height="22" rx="6" fill="#111A14" stroke="#17261D" stroke-width="1"/>
-    <text x="46" y="15" text-anchor="middle" font-size="10" fill="#7E9E88">Sample data</text>
+    <rect width="92" height="22" rx="6" fill="#111824" stroke="#172230" stroke-width="1"/>
+    <text x="46" y="15" text-anchor="middle" font-size="10" fill="#8B9BB0">Sample data</text>
   </g>
     
-      <rect class="blk" x="62" y="244" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.15s"/><rect class="blk" x="62" y="226" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.21s"/><rect class="blk" x="62" y="208" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.27s"/><rect class="blk" x="62" y="190" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.33s"/><rect class="blk" x="62" y="172" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.39s"/><rect class="blk" x="62" y="154" width="54" height="14" rx="3" fill="#22C55E" style="animation-delay:0.45s"/><rect class="blk" x="62" y="136" width="54" height="14" rx="3" fill="#22C55E" style="animation-delay:0.51s"/><rect class="blk" x="62" y="118" width="54" height="14" rx="3" fill="#86EFAC" style="animation-delay:0.57s"/><rect class="blk" x="62" y="100" width="54" height="14" rx="3" fill="#86EFAC" style="animation-delay:0.63s"/>
-      <text class="num" x="89" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#EAF7EE" style="animation-delay:0.79s">412</text>
-      <text x="89" y="286" text-anchor="middle" font-size="12" fill="#7E9E88">Commits</text>
+      <rect class="blk" x="62" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.15s"/><rect class="blk" x="62" y="226" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.21s"/><rect class="blk" x="62" y="208" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.27s"/><rect class="blk" x="62" y="190" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.33s"/><rect class="blk" x="62" y="172" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.39s"/><rect class="blk" x="62" y="154" width="54" height="14" rx="3" fill="#18A88C" style="animation-delay:0.45s"/><rect class="blk" x="62" y="136" width="54" height="14" rx="3" fill="#18A88C" style="animation-delay:0.51s"/><rect class="blk" x="62" y="118" width="54" height="14" rx="3" fill="#5EEAD4" style="animation-delay:0.57s"/><rect class="blk" x="62" y="100" width="54" height="14" rx="3" fill="#5EEAD4" style="animation-delay:0.63s"/>
+      <text class="num" x="89" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:0.79s">412</text>
+      <text x="89" y="286" text-anchor="middle" font-size="12" fill="#8B9BB0">Commits</text>
     
-      <rect class="blk" x="174" y="244" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.29s"/><rect class="blk" x="174" y="226" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.35s"/><rect class="blk" x="174" y="208" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.41s"/><rect class="blk" x="174" y="190" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.47s"/><rect class="blk" x="174" y="172" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.53s"/>
-      <text class="num" x="201" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#EAF7EE" style="animation-delay:0.69s">28</text>
-      <text x="201" y="286" text-anchor="middle" font-size="12" fill="#7E9E88">PRs</text>
+      <rect class="blk" x="174" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.29s"/><rect class="blk" x="174" y="226" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.35s"/><rect class="blk" x="174" y="208" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.41s"/><rect class="blk" x="174" y="190" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.47s"/><rect class="blk" x="174" y="172" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.53s"/>
+      <text class="num" x="201" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:0.69s">28</text>
+      <text x="201" y="286" text-anchor="middle" font-size="12" fill="#8B9BB0">PRs</text>
     
-      <rect class="blk" x="286" y="244" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.43s"/><rect class="blk" x="286" y="226" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.49s"/><rect class="blk" x="286" y="208" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.55s"/><rect class="blk" x="286" y="190" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.61s"/>
-      <text class="num" x="313" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#EAF7EE" style="animation-delay:0.77s">19</text>
-      <text x="313" y="286" text-anchor="middle" font-size="12" fill="#7E9E88">Issues</text>
+      <rect class="blk" x="286" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.43s"/><rect class="blk" x="286" y="226" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.49s"/><rect class="blk" x="286" y="208" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.55s"/><rect class="blk" x="286" y="190" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.61s"/>
+      <text class="num" x="313" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:0.77s">19</text>
+      <text x="313" y="286" text-anchor="middle" font-size="12" fill="#8B9BB0">Issues</text>
     
-      <rect class="blk" x="398" y="244" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.57s"/><rect class="blk" x="398" y="226" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.63s"/><rect class="blk" x="398" y="208" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.69s"/><rect class="blk" x="398" y="190" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.75s"/><rect class="blk" x="398" y="172" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.81s"/><rect class="blk" x="398" y="154" width="54" height="14" rx="3" fill="#22C55E" style="animation-delay:0.87s"/>
-      <text class="num" x="425" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#EAF7EE" style="animation-delay:1.03s">46</text>
-      <text x="425" y="286" text-anchor="middle" font-size="12" fill="#7E9E88">Stars</text>
+      <rect class="blk" x="398" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.57s"/><rect class="blk" x="398" y="226" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.63s"/><rect class="blk" x="398" y="208" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.69s"/><rect class="blk" x="398" y="190" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.75s"/><rect class="blk" x="398" y="172" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.81s"/><rect class="blk" x="398" y="154" width="54" height="14" rx="3" fill="#18A88C" style="animation-delay:0.87s"/>
+      <text class="num" x="425" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:1.03s">46</text>
+      <text x="425" y="286" text-anchor="middle" font-size="12" fill="#8B9BB0">Stars</text>
     
-      <rect class="blk" x="510" y="244" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.71s"/><rect class="blk" x="510" y="226" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.77s"/><rect class="blk" x="510" y="208" width="54" height="14" rx="3" fill="#0D3B22" style="animation-delay:0.83s"/><rect class="blk" x="510" y="190" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.89s"/><rect class="blk" x="510" y="172" width="54" height="14" rx="3" fill="#0E7A3E" style="animation-delay:0.95s"/>
-      <text class="num" x="537" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#EAF7EE" style="animation-delay:1.11s">24</text>
-      <text x="537" y="286" text-anchor="middle" font-size="12" fill="#7E9E88">Repos</text>
+      <rect class="blk" x="510" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.71s"/><rect class="blk" x="510" y="226" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.77s"/><rect class="blk" x="510" y="208" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.83s"/><rect class="blk" x="510" y="190" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.89s"/><rect class="blk" x="510" y="172" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.95s"/>
+      <text class="num" x="537" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:1.11s">24</text>
+      <text x="537" y="286" text-anchor="middle" font-size="12" fill="#8B9BB0">Repos</text>
     
   
 </svg>

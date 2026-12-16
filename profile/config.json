@@ -117,11 +117,11 @@
       "squares": ["#E6F2EA", "#9BE9A8", "#40C463", "#30A14E", "#216E39"]
     },
     "dark": {
-      "card": "#050706",
-      "border": "#17261D",
-      "text": "#EAF7EE",
-      "secondary": "#7E9E88",
-      "squares": ["#111A14", "#0D3B22", "#0E7A3E", "#22C55E", "#86EFAC"]
+      "card": "#06090F",
+      "border": "#172230",
+      "text": "#E6EDF5",
+      "secondary": "#8B9BB0",
+      "squares": ["#111824", "#12344D", "#0E6B78", "#18A88C", "#5EEAD4"]
     }
   }
 }

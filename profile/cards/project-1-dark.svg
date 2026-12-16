@@ -21,30 +21,30 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="629" height="219" rx="16" fill="#050706" stroke="#17261D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="219" rx="16" fill="#06090F" stroke="#172230" stroke-width="1"/>
   
     <g class="p-in" style="animation-delay:0.00s">
-      <rect x="34" y="34" width="12" height="12" rx="3" fill="#22C55E"/>
-      <text x="56" y="45" font-size="17" font-weight="700" fill="#EAF7EE">Futuro Construções SPA</text>
-      <text x="596" y="45" text-anchor="end" font-size="16" fill="#7E9E88">↗</text>
-      <text x="34" y="92" font-size="13" fill="#7E9E88">Corporate Single Page Application with 3D visuals and</text><text x="34" y="114" font-size="13" fill="#7E9E88">smooth motion</text>
-      <rect x="480" y="173" width="10" height="10" rx="2.5" fill="#86EFAC"/>
-      <text x="498" y="182" font-size="12" font-weight="700" fill="#7E9E88">TypeScript</text>
+      <rect x="34" y="34" width="12" height="12" rx="3" fill="#18A88C"/>
+      <text x="56" y="45" font-size="17" font-weight="700" fill="#E6EDF5">Futuro Construções SPA</text>
+      <text x="596" y="45" text-anchor="end" font-size="16" fill="#8B9BB0">↗</text>
+      <text x="34" y="92" font-size="13" fill="#8B9BB0">Corporate Single Page Application with 3D visuals and</text><text x="34" y="114" font-size="13" fill="#8B9BB0">smooth motion</text>
+      <rect x="480" y="173" width="10" height="10" rx="2.5" fill="#5EEAD4"/>
+      <text x="498" y="182" font-size="12" font-weight="700" fill="#8B9BB0">TypeScript</text>
     </g>
     
       <g class="t-pop" style="animation-delay:0.30s">
-        <rect x="34" y="166" width="63" height="26" rx="6" fill="#111A14" stroke="#17261D" stroke-width="1"/>
-        <text x="65.5" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#EAF7EE">React</text>
+        <rect x="34" y="166" width="63" height="26" rx="6" fill="#111824" stroke="#172230" stroke-width="1"/>
+        <text x="65.5" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#E6EDF5">React</text>
       </g>
     
       <g class="t-pop" style="animation-delay:0.40s">
-        <rect x="107" y="166" width="88" height="26" rx="6" fill="#111A14" stroke="#17261D" stroke-width="1"/>
-        <text x="150.8" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#EAF7EE">Tailwind</text>
+        <rect x="107" y="166" width="88" height="26" rx="6" fill="#111824" stroke="#172230" stroke-width="1"/>
+        <text x="150.8" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#E6EDF5">Tailwind</text>
       </g>
     
       <g class="t-pop" style="animation-delay:0.50s">
-        <rect x="204.6" y="166" width="88" height="26" rx="6" fill="#111A14" stroke="#17261D" stroke-width="1"/>
-        <text x="248.4" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#EAF7EE">Three.js</text>
+        <rect x="204.6" y="166" width="88" height="26" rx="6" fill="#111824" stroke="#172230" stroke-width="1"/>
+        <text x="248.4" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#E6EDF5">Three.js</text>
       </g>
     
   

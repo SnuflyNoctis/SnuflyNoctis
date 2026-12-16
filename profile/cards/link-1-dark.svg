@@ -15,13 +15,13 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="294" height="83" rx="16" fill="#050706" stroke="#17261D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="294" height="83" rx="16" fill="#06090F" stroke="#172230" stroke-width="1"/>
   
     <g class="lk" style="animation-delay:0.00s">
-      <rect x="20" y="20" width="44" height="44" rx="10" fill="#111A14" stroke="#17261D" stroke-width="1"/>
-      <g transform="translate(29,29)"><svg width="26" height="26" viewBox="0 0 24 24" style="color:#86EFAC"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/><path d="M12 3a13.5 13.5 0 0 0 0 18"/><path d="M12 3a13.5 13.5 0 0 1 0 18"/></g></svg></g>
-      <text x="80" y="47" font-size="16" font-weight="700" fill="#EAF7EE">Portfolio</text>
-      <text x="271" y="47" text-anchor="end" font-size="15" fill="#7E9E88">↗</text>
+      <rect x="20" y="20" width="44" height="44" rx="10" fill="#111824" stroke="#172230" stroke-width="1"/>
+      <g transform="translate(29,29)"><svg width="26" height="26" viewBox="0 0 24 24" style="color:#5EEAD4"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/><path d="M12 3a13.5 13.5 0 0 0 0 18"/><path d="M12 3a13.5 13.5 0 0 1 0 18"/></g></svg></g>
+      <text x="80" y="47" font-size="16" font-weight="700" fill="#E6EDF5">Portfolio</text>
+      <text x="271" y="47" text-anchor="end" font-size="15" fill="#8B9BB0">↗</text>
     </g>
   
 </svg>

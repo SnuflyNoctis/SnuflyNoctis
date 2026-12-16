@@ -477,33 +477,33 @@ async function renderHeader(theme, mode) {
 
   const styleCss = `
     ${fontCss}
-    .sq-pop { transform-box: fill-box; transform-origin: center; animation: sqPop 20s ease-in-out infinite; }
-    .sq-bg { animation: bgFade 20s ease-in-out infinite; }
-    .bg-sq { animation: bgFade 20s ease-in-out infinite; }
-    .nm-sq { transform-box: fill-box; transform-origin: center; animation: nameLit 20s ease-in-out infinite; }
-    .txt-in { animation: txtFade 20s ease-in-out infinite; }
+    .sq-pop { transform-box: fill-box; transform-origin: center; animation: sqPop 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .sq-bg { animation: bgFade 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .bg-sq { animation: bgFade 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .nm-sq { transform-box: fill-box; transform-origin: center; animation: nameLit 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .txt-in { animation: txtFade 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     @keyframes sqPop {
-      0%, 2% { opacity: 0; transform: scale(0.35); }
+      0%, 2% { opacity: 0; transform: scale(0.75); }
       10%, 84% { opacity: 1; transform: scale(1); }
-      92%, 100% { opacity: 0; transform: scale(0.35); }
+      93%, 100% { opacity: 0; transform: scale(0.75); }
     }
     @keyframes bgFade {
-      0%, 2% { opacity: 0.15; }
+      0%, 2% { opacity: 0.2; }
       10%, 84% { opacity: 1; }
-      92%, 100% { opacity: 0.15; }
+      93%, 100% { opacity: 0.2; }
     }
     @keyframes nameLit {
-      0%, 8% { opacity: 0; transform: scale(0.5); filter: brightness(1); }
-      16% { opacity: 1; transform: scale(1.06); filter: brightness(1.3); }
+      0%, 7% { opacity: 0; transform: scale(0.78); filter: brightness(1); }
+      15% { opacity: 1; transform: scale(1.04); filter: brightness(1.2); }
       22%, 44% { opacity: 1; transform: scale(1); filter: brightness(1); }
-      52% { opacity: 1; transform: scale(1.04); filter: brightness(1.45); }
+      52% { opacity: 1; transform: scale(1.03); filter: brightness(1.3); }
       60%, 84% { opacity: 1; transform: scale(1); filter: brightness(1); }
-      92%, 100% { opacity: 0; transform: scale(0.5); filter: brightness(1); }
+      93%, 100% { opacity: 0; transform: scale(0.78); filter: brightness(1); }
     }
     @keyframes txtFade {
-      0%, 6% { opacity: 0; }
-      15%, 85% { opacity: 1; }
-      93%, 100% { opacity: 0; }
+      0%, 5% { opacity: 0; transform: translateY(4px); }
+      14%, 85% { opacity: 1; transform: translateY(0); }
+      93%, 100% { opacity: 0; transform: translateY(4px); }
     }
   `;
 
@@ -549,17 +549,17 @@ async function renderAbout(theme) {
 
   const styleCss = `
     ${fontCss}
-    .branch-line { stroke-dasharray: ${totalLineH}; stroke-dashoffset: 0; animation: drawLine 20s ease-in-out infinite; }
-    .row-in { animation: rowPop 20s ease-in-out infinite; }
+    .branch-line { stroke-dasharray: ${totalLineH}; stroke-dashoffset: 0; animation: drawLine 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .row-in { animation: rowPop 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     @keyframes drawLine {
-      0%, 2% { stroke-dashoffset: ${totalLineH}; opacity: 0.2; }
-      18%, 84% { stroke-dashoffset: 0; opacity: 1; }
-      92%, 100% { stroke-dashoffset: ${totalLineH}; opacity: 0.2; }
+      0%, 2% { stroke-dashoffset: ${totalLineH}; opacity: 0.25; }
+      16%, 84% { stroke-dashoffset: 0; opacity: 1; }
+      93%, 100% { stroke-dashoffset: ${totalLineH}; opacity: 0.25; }
     }
     @keyframes rowPop {
-      0%, 2% { opacity: 0; transform: translateX(-10px); }
+      0%, 2% { opacity: 0; transform: translateX(-8px); }
       10%, 84% { opacity: 1; transform: translateX(0); }
-      92%, 100% { opacity: 0; transform: translateX(-10px); }
+      93%, 100% { opacity: 0; transform: translateX(-8px); }
     }
   `;
 
@@ -609,11 +609,11 @@ async function renderStack(theme) {
 
   const styleCss = `
     ${fontCss}
-    .tile { transform-box: fill-box; transform-origin: center; animation: flipIn 20s ease-in-out infinite; }
+    .tile { transform-box: fill-box; transform-origin: center; animation: flipIn 20s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     @keyframes flipIn {
-      0%, 2% { opacity: 0; transform: scaleX(0.15) scaleY(0.9); }
-      10%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-      92%, 100% { opacity: 0; transform: scaleX(0.15) scaleY(0.9); }
+      0%, 2% { opacity: 0; transform: scale(0.84); }
+      10%, 84% { opacity: 1; transform: scale(1); }
+      93%, 100% { opacity: 0; transform: scale(0.84); }
     }
   `;
 

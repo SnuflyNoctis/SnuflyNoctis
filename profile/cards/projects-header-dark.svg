@@ -15,10 +15,10 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="75" rx="16" fill="#050706" stroke="#17261D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="75" rx="16" fill="#06090F" stroke="#172230" stroke-width="1"/>
   
-    <rect class="psq" x="44" y="32" width="12" height="12" rx="3" fill="#111A14" style="animation-delay:0.00s"/><rect class="psq" x="60" y="32" width="12" height="12" rx="3" fill="#0D3B22" style="animation-delay:0.08s"/><rect class="psq" x="76" y="32" width="12" height="12" rx="3" fill="#0E7A3E" style="animation-delay:0.16s"/><rect class="psq" x="92" y="32" width="12" height="12" rx="3" fill="#22C55E" style="animation-delay:0.24s"/><rect class="psq" x="108" y="32" width="12" height="12" rx="3" fill="#86EFAC" style="animation-delay:0.32s"/>
-    <text x="134" y="43" font-size="15" font-weight="700" fill="#EAF7EE">PROJECTS</text>
-    <text x="1236" y="43" text-anchor="end" font-size="13" fill="#7E9E88">Selected repositories &amp; web applications</text>
+    <rect class="psq" x="44" y="32" width="12" height="12" rx="3" fill="#111824" style="animation-delay:0.00s"/><rect class="psq" x="60" y="32" width="12" height="12" rx="3" fill="#12344D" style="animation-delay:0.08s"/><rect class="psq" x="76" y="32" width="12" height="12" rx="3" fill="#0E6B78" style="animation-delay:0.16s"/><rect class="psq" x="92" y="32" width="12" height="12" rx="3" fill="#18A88C" style="animation-delay:0.24s"/><rect class="psq" x="108" y="32" width="12" height="12" rx="3" fill="#5EEAD4" style="animation-delay:0.32s"/>
+    <text x="134" y="43" font-size="15" font-weight="700" fill="#E6EDF5">PROJECTS</text>
+    <text x="1236" y="43" text-anchor="end" font-size="13" fill="#8B9BB0">Selected repositories &amp; web applications</text>
   
 </svg>
