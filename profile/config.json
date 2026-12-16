@@ -1,0 +1,127 @@
+{
+  "username": "SnuflyNoctis",
+  "headerName": "JOAO V.",
+  "role": "Front-End Developer & CS Student building immersive web interfaces and full-stack apps.",
+  "location": "Vitória da Conquista, Brazil",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building corporate SPAs with React, TypeScript, Tailwind CSS and Three.js at Futuro Construções",
+      "date": "today"
+    },
+    {
+      "message": "learning Node.js, Prisma, Drizzle, Zod and AWS cloud architecture",
+      "date": "this week"
+    },
+    {
+      "message": "shipped internal fleet and SESMT systems plus custom AI agent workflows",
+      "date": "last month"
+    },
+    {
+      "message": "started Computer Science degree and web development journey",
+      "date": "Feb 2024"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Zod", "icon": "zod" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Bun", "icon": "bun" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "pnpm", "icon": "pnpm" },
+    { "name": "npm", "icon": "npm" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "visualstudiocode" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "amazonaws" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Arch Linux", "icon": "archlinux" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Notion", "icon": "notion" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Gemini", "icon": "googlegemini" },
+    { "name": "Antigravity", "icon": "antigravity" }
+  ],
+  "projects": [
+    {
+      "name": "Futuro Construções SPA",
+      "url": "https://github.com/SnuflyNoctis",
+      "description": "Corporate Single Page Application with 3D visuals and smooth motion",
+      "language": "TypeScript",
+      "tags": ["React", "Tailwind", "Three.js"]
+    },
+    {
+      "name": "Chamados de TI",
+      "url": "https://github.com/SnuflyNoctis",
+      "description": "Internal IT ticketing system with REST API integration and animations",
+      "language": "TypeScript",
+      "tags": ["React", "REST API", "Docker"]
+    },
+    {
+      "name": "Pet Scheduler",
+      "url": "https://github.com/SnuflyNoctis",
+      "description": "Appointment scheduling web app with interactive modals and notifications",
+      "language": "JavaScript",
+      "tags": ["HTML", "CSS", "JSON Server"]
+    },
+    {
+      "name": "Sorteador de Números",
+      "url": "https://github.com/SnuflyNoctis",
+      "description": "Non-repeating random number generator with animated modal transitions",
+      "language": "JavaScript",
+      "tags": ["HTML", "CSS", "Hugeicons"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://joao-dev-portfolio.web.app",
+      "icon": "globe"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/SnuflyNoctis",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/joaovictor-lacerda/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:joaovd.contato@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "themes": {
+    "light": {
+      "card": "#F4FBF6",
+      "border": "#D1E7D8",
+      "text": "#0D1F12",
+      "secondary": "#4D6B55",
+      "squares": ["#E6F2EA", "#9BE9A8", "#40C463", "#30A14E", "#216E39"]
+    },
+    "dark": {
+      "card": "#050706",
+      "border": "#17261D",
+      "text": "#EAF7EE",
+      "secondary": "#7E9E88",
+      "squares": ["#111A14", "#0D3B22", "#0E7A3E", "#22C55E", "#86EFAC"]
+    }
+  }
+}
