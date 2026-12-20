@@ -28,7 +28,7 @@
     
     
       <rect class="blk" x="62" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.15s"/><rect class="blk" x="62" y="226" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.21s"/><rect class="blk" x="62" y="208" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.27s"/><rect class="blk" x="62" y="190" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.33s"/><rect class="blk" x="62" y="172" width="54" height="14" rx="3" fill="#0E6B78" style="animation-delay:0.39s"/><rect class="blk" x="62" y="154" width="54" height="14" rx="3" fill="#18A88C" style="animation-delay:0.45s"/><rect class="blk" x="62" y="136" width="54" height="14" rx="3" fill="#18A88C" style="animation-delay:0.51s"/><rect class="blk" x="62" y="118" width="54" height="14" rx="3" fill="#5EEAD4" style="animation-delay:0.57s"/><rect class="blk" x="62" y="100" width="54" height="14" rx="3" fill="#5EEAD4" style="animation-delay:0.63s"/>
-      <text class="num" x="89" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:0.79s">501</text>
+      <text class="num" x="89" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF5" style="animation-delay:0.79s">502</text>
       <text x="89" y="286" text-anchor="middle" font-size="12" fill="#8B9BB0">Commits</text>
     
       <rect class="blk" x="174" y="244" width="54" height="14" rx="3" fill="#12344D" style="animation-delay:0.29s"/>
